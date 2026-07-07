@@ -1,0 +1,49 @@
+{
+    "webhook_url": "YOUR_DISCORD_WEBHOOK_URL_FOR_ALERTS",
+    "accounts": [
+        {
+            "username": "Account_1",
+            "token": "YOUR_DISCORD_TOKEN_HERE",
+            "session_id": "YOUR_DISCORD_SESSION_ID_HERE",
+            "cooldown": 2.4
+        },
+        {
+            "username": "Account_2",
+            "token": "YOUR_SECOND_TOKEN_HERE",
+            "session_id": "YOUR_SECOND_SESSION_ID_HERE",
+            "cooldown": 2.6
+        }
+    ],
+    "bot": {
+        "application_id": "574652751745777665",
+        "command_id": "912432960643416115",
+        "command_version": "1207457860208824332",
+        "profile_cmd_id": "",
+        "inventory_cmd_id": "",
+        "sell_cmd_id": ""
+    },
+    "farming": {
+        "guild_id": "YOUR_PRIVATE_SERVER_ID",
+        "channels": [
+            "YOUR_PRIVATE_CHANNEL_ID_1",
+            "YOUR_PRIVATE_CHANNEL_ID_2"
+        ],
+        "account_username": "Your_Discord_Username",
+        "master_ping_id": "YOUR_MASTER_USER_ID_TO_UNPAUSE"
+    },
+    "spoofing": {
+        "super_properties": {
+            "os": "Windows",
+            "browser": "Discord Client",
+            "release_channel": "stable",
+            "client_version": "1.0.9015",
+            "os_version": "10.0.19045",
+            "os_arch": "x64",
+            "system_locale": "en-US",
+            "client_build_number": 213426,
+            "native_build_number": 34857,
+            "client_version_string": "1.0.9015"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) discord/1.0.9015 Chrome/108.0.5359.215 Electron/22.3.2 Safari/537.36"
+    }
+}
